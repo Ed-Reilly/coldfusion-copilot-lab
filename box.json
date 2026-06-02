@@ -1,0 +1,14 @@
+{
+  "name": "cfml-copilot-lab",
+  "version": "1.0.0",
+  "author": "Workshop Participant",
+  "slug": "cfml-copilot-lab",
+  "type": "web",
+  "shortDescription": "A small CFML application for practicing GitHub Copilot workflows.",
+  "engines": [
+    {
+      "type": "lucee",
+      "version": "5+"
+    }
+  ]
+}
