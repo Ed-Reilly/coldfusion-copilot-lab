@@ -1,0 +1,31 @@
+{
+  "name": "CFML Copilot Lab",
+  "image": "ortussolutions/commandbox:latest",
+
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+
+  "forwardPorts": [8080],
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "com-adobe-coldfusion.adobe-cfml-lsp",
+        "KamasamaK.vscode-cfml"
+      ],
+      "settings": {
+        "files.associations": {
+          "*.cfm": "cfml",
+          "*.cfc": "cfml",
+          "*.cfscript": "cfml"
+        },
+        "editor.formatOnSave": false
+      }
+    }
+  },
+
+  "postCreateCommand": "box version",
+
+  "remoteUser": "root"
+}

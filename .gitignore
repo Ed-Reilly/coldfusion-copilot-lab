@@ -1,0 +1,27 @@
+.env
+*.local
+local.properties
+secrets.json
+
+# Logs and temporary files
+logs/
+temp/
+tmp/
+*.log
+
+# Generated output
+dist/
+build-output/
+coverage/
+
+# Uploaded or runtime-generated files
+uploads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node or frontend tooling if added later
+node_modules/
